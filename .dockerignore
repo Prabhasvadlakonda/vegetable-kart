@@ -1,0 +1,28 @@
+# Build context is the repository root; keep images small and free of secrets.
+**/node_modules
+**/.next
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+.venv
+.git
+.github
+
+# Local state and secrets
+backend/.env
+backend/vegetable_kart.db
+frontend/.env.local
+.env
+
+# Non-runtime assets
+docs
+tests
+*.zip
+web.html
+sport bikes
+myshop
+vegkart
+vk-mart-mern
+vk-motorsport
+agentforge
+VK MART

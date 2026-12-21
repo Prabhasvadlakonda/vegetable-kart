@@ -1,0 +1,42 @@
+# Secrets and local configuration
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/vegetable_kart.db
+*.db-journal
+*.sqlite3
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Tooling
+coverage/
+htmlcov/
+.DS_Store
+Thumbs.db
+
+# Local data dumps
+.mongo/
+*.log
+
+# Unrelated local projects sharing this workspace (not part of Vegetable Kart)
+/agentforge/
+/myshop/
+/sport bikes/
+/vegkart/
+/VK MART/
+/vk-mart-mern/
+/vk-motorsport/
+/web.html
+/vk-mart-mern.zip
