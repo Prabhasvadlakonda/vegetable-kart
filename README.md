@@ -41,7 +41,7 @@ Prices are in Indian Rupees (INR), stored server-side as integer paise to avoid 
 | Payments | Razorpay (test mode), COD | Online and cash-on-delivery checkout |
 | Deployment | Docker, Docker Compose | Reproducible multi-service stack |
 
-More detail: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+More detail: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). Cloud deployment (Render + Vercel): [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
 
 ## Repository structure
 
